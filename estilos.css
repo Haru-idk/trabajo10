@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin-left: 120px;
+}
+
+#container {
+  display: grid;
+  width: 800px;
+  height: 400px;
+  margin-left: 120px;
+  border: 2px solid black;
+
+  grid-template-areas:
+    "uno dos dos tres"
+    "uno cinco siete cuatro"
+    "uno ocho seis cuatro";
+
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 5px;
+}
+
+.caja {
+  color: white;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+}
+
+.uno    { grid-area: uno; background-color: green; }
+.dos    { grid-area: dos; background-color: green; }
+.tres   { grid-area: tres; background-color: red; }
+.cuatro { grid-area: cuatro; background-color: green; }
+.cinco  { grid-area: cinco; background-color: orange; }
+.seis   { grid-area: seis; background-color: orange; }
+.siete  { grid-area: siete; background-color: red; }
+.ocho   { grid-area: ocho; background-color: red; }
